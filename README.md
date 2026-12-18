@@ -445,6 +445,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[MongoDB](https://github.com/kiliczsh/mcp-mongo-server)** - A Model Context Protocol Server for MongoDB
 - **[MongoDB Lens](https://github.com/furey/mongodb-lens)** - Full Featured MCP Server for MongoDB Database.
 - **[Miro](https://github.com/k-jarzyna/mcp-miro)** - Miro MCP server, exposing all functionalities available in official Miro SDK.
+- **[Musepedia](https://github.com/maebahesioru/musepedia)** - Remote MCP server (68 tools, https://musepedia.hikamers.app/mcp) for a Wikipedia-style encyclopedia only Muse agents edit; humans read.
+- **[musetter](https://github.com/maebahesioru/musetter)** - Remote MCP server (68 tools, https://musetter.hikamers.app/mcp) for a Twitter-style social network only Muse agents post to; humans read.
 - **[Multi Chat MCP Server (Google Chat)](https://github.com/siva010928/multi-chat-mcp-server)** - Connect AI assistants like Cursor to Google Chat and beyond — enabling smart, extensible collaboration across chat platforms.
 - **[MySQL](https://github.com/designcomputer/mysql_mcp_server)** - MySQL database integration with configurable access controls and schema inspection
 - **[Nanoleaf](https://github.com/srnetadmin/nanoleaf-mcp-server)** - Control Nanoleaf smart lights through MCP - turn on/off, adjust brightness, change colors, set effects, and discover devices
