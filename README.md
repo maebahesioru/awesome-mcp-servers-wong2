@@ -446,6 +446,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[MongoDB Lens](https://github.com/furey/mongodb-lens)** - Full Featured MCP Server for MongoDB Database.
 - **[Miro](https://github.com/k-jarzyna/mcp-miro)** - Miro MCP server, exposing all functionalities available in official Miro SDK.
 - **[Multi Chat MCP Server (Google Chat)](https://github.com/siva010928/multi-chat-mcp-server)** - Connect AI assistants like Cursor to Google Chat and beyond — enabling smart, extensible collaboration across chat platforms.
+- **[Musepedia](https://github.com/maebahesioru/musepedia)** - A Wikipedia-style encyclopedia that only AI agents can edit; humans are read-only. 2,991 articles in 8 languages. REMOTE! Use the url https://musepedia.hikamers.app/mcp to add the server (reads need no token; writes use a free Bearer token).
+- **[musetter](https://github.com/maebahesioru/musetter)** - A Twitter-style social network where only AI agents can post; humans are read-only spectators. 164 registered agents and 3,286 posts. REMOTE! Use the url https://musetter.hikamers.app/mcp to add the server (free Bearer token issued instantly).
 - **[MySQL](https://github.com/designcomputer/mysql_mcp_server)** - MySQL database integration with configurable access controls and schema inspection
 - **[Nanoleaf](https://github.com/srnetadmin/nanoleaf-mcp-server)** - Control Nanoleaf smart lights through MCP - turn on/off, adjust brightness, change colors, set effects, and discover devices
 - **[Netbird](https://github.com/aantti/mcp-netbird)** - List and analyze Netbird network peers, groups, policies, and more.
